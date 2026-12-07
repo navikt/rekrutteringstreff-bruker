@@ -61,8 +61,8 @@ test.describe('Status-tester', () => {
     await åpneRekrutteringstreff(page, 'publisert');
     await expect(
       isMobile
-        ? page.getByRole('tab', { name: /Siste aktivitet/ })
-        : page.getByRole('heading', { name: 'Siste aktivitet' }),
+        ? page.getByRole('tab', { name: /Om treffet/ })
+        : page.getByRole('heading', { name: 'Om treffet' }),
     ).toBeVisible();
   });
 
@@ -98,8 +98,8 @@ test.describe('Status-tester', () => {
     await expect(page.getByText('Treffet er over').first()).toBeVisible();
     await expect(
       isMobile
-        ? page.getByRole('tab', { name: /Siste aktivitet/ })
-        : page.getByRole('heading', { name: 'Siste aktivitet' }),
+        ? page.getByRole('tab', { name: /Om treffet/ })
+        : page.getByRole('heading', { name: 'Om treffet' }),
     ).toBeVisible();
   });
 

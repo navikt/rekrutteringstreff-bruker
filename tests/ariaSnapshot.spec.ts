@@ -46,7 +46,7 @@ test.describe('Aria-snapshots', { tag: '@a11y' }, () => {
     await expect(page.getByRole('main')).toMatchAriaSnapshot(`
       - main:
         - heading [level=1]
-        - heading "Siste aktivitet" [level=2]
+        - heading "Om treffet" [level=2]
         - heading [level=3]
         - heading "Arbeidsgivere" [level=2]
         - heading [level=3]
