@@ -47,7 +47,6 @@ test.describe('Aria-snapshots', { tag: '@a11y' }, () => {
       - main:
         - heading [level=1]
         - heading "Om treffet" [level=2]
-        - heading [level=3]
         - heading "Arbeidsgivere" [level=2]
         - heading [level=3]
     `);

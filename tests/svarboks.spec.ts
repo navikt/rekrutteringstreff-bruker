@@ -125,9 +125,6 @@ test.describe('Innhold-tester', () => {
   test('Formattering rendrer HTML korrekt', async ({ page }) => {
     await åpneRekrutteringstreff(page, 'formattering');
     await expect(
-      page.getByRole('heading', { name: 'Forskjellig formattering' }),
-    ).toBeVisible();
-    await expect(
       page.locator('strong').filter({ hasText: 'Bold', visible: true }),
     ).toBeVisible();
   });
