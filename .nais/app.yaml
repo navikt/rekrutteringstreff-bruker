@@ -17,8 +17,8 @@ spec:
         - id: elastic
       enabled: true
   replicas:
-    max: 2
-    min: 1
+    max: {{ max_replicas }}
+    min: {{ min_replicas }}
   image: {{ image }}
   ingresses:
     - {{ NEXT_PUBLIC_BASE_URL }}
