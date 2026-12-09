@@ -145,10 +145,7 @@ const VisRekrutteringstreff: React.FC<VisRekrutteringstreffProps> = ({
               <Show below='lg'>
                 <Tabs defaultValue='innlegg'>
                   <Tabs.List>
-                    <Tabs.Tab
-                      value='innlegg'
-                      label={`Siste aktivitet (${rekrutteringstreff.innlegg.length})`}
-                    />
+                    <Tabs.Tab value='innlegg' label={`Om treffet`} />
                     {rekrutteringstreff.kategori !==
                       RekrutteringstreffKategori.WORKOP && (
                       <Tabs.Tab
@@ -157,15 +154,15 @@ const VisRekrutteringstreff: React.FC<VisRekrutteringstreffProps> = ({
                       />
                     )}
                   </Tabs.List>
-                  <Tabs.Panel value='innlegg'>
+                  <Tabs.Panel value='innlegg' className={'mt-4'}>
                     <Heading level='2' size='xsmall' className='sr-only'>
-                      Siste aktivitet
+                      Om treffet
                     </Heading>
                     <InnleggListe innlegg={rekrutteringstreff.innlegg} />
                   </Tabs.Panel>
                   {rekrutteringstreff.kategori !==
                     RekrutteringstreffKategori.WORKOP && (
-                    <Tabs.Panel value='arbeidsgivere'>
+                    <Tabs.Panel value='arbeidsgivere' className={'mt-4'}>
                       <Heading level='2' size='xsmall' className='sr-only'>
                         Arbeidsgivere
                       </Heading>
@@ -181,7 +178,7 @@ const VisRekrutteringstreff: React.FC<VisRekrutteringstreffProps> = ({
                 <HGrid columns={'65% 35%'}>
                   <div className='pr-8'>
                     <Heading level='2' size='xsmall' className='mb-4'>
-                      Siste aktivitet
+                      Om treffet
                     </Heading>
                     <InnleggListe innlegg={rekrutteringstreff.innlegg} />
                   </div>

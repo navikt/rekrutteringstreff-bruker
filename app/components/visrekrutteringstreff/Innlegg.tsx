@@ -12,7 +12,11 @@ export interface InnleggProps {
 
 const Innlegg: React.FC<InnleggProps> = ({ innlegg }) => {
   return (
-    <BoksMedTittelOgInnhold tittel={innlegg.tittel} tittelNivå='3'>
+    // Kommentert ut fordi vi i dag ikke støtter flere innlegg, og heller bruker standard tittel
+    // "Om treffet" som tittel utenfor boksen. Fjern kommentaren og bruk tittel fra innlegg når vi støtter flere innlegg
+    //<BoksMedTittelOgInnhold tittel={innlegg.tittel} tittelNivå='3'>
+
+    <BoksMedTittelOgInnhold className={'pt-1'}>
       <div
         className='[&_ul]:list-disc [&_ul]:pl-6'
         dangerouslySetInnerHTML={{

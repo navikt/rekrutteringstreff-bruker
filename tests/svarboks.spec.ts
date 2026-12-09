@@ -61,8 +61,8 @@ test.describe('Status-tester', () => {
     await åpneRekrutteringstreff(page, 'publisert');
     await expect(
       isMobile
-        ? page.getByRole('tab', { name: /Siste aktivitet/ })
-        : page.getByRole('heading', { name: 'Siste aktivitet' }),
+        ? page.getByRole('tab', { name: /Om treffet/ })
+        : page.getByRole('heading', { name: 'Om treffet' }),
     ).toBeVisible();
   });
 
@@ -98,8 +98,8 @@ test.describe('Status-tester', () => {
     await expect(page.getByText('Treffet er over').first()).toBeVisible();
     await expect(
       isMobile
-        ? page.getByRole('tab', { name: /Siste aktivitet/ })
-        : page.getByRole('heading', { name: 'Siste aktivitet' }),
+        ? page.getByRole('tab', { name: /Om treffet/ })
+        : page.getByRole('heading', { name: 'Om treffet' }),
     ).toBeVisible();
   });
 
@@ -124,9 +124,6 @@ test.describe('Innhold-tester', () => {
 
   test('Formattering rendrer HTML korrekt', async ({ page }) => {
     await åpneRekrutteringstreff(page, 'formattering');
-    await expect(
-      page.getByRole('heading', { name: 'Forskjellig formattering' }),
-    ).toBeVisible();
     await expect(
       page.locator('strong').filter({ hasText: 'Bold', visible: true }),
     ).toBeVisible();
