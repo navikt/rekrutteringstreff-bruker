@@ -52,9 +52,17 @@ updates:
       prefix: "chore"
       include: "scope"
     groups:
-      github-actions:
+      minor-og-patch:
         patterns:
           - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
 
 # Define the registry
 registries:
