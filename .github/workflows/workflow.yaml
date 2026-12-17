@@ -15,7 +15,7 @@ jobs:
       playwright-shards: 4
       dev-vars-path: '.nais/dev-gcp.json'
       prod-vars-path: '.nais/prod-gcp.json'
-      deploy-dev-branch: 'fjern-overskrift-siste-aktivitet'
+      deploy-dev-branch: 'oppgrader-dekoratoren-v5'
     secrets: inherit
     permissions:
       actions: write
